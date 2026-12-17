@@ -15,7 +15,7 @@ $env:OLLAMA_URL="http://localhost:11434"
 $env:OLLAMA_MODEL="llama3.2"
 python app.py
 ```
-Open http://127.0.0.1:5000
+https://ai-study-planner-and-quiz-generation2-1.onrender.com/quiz
 
 Keep Ollama running in the background. Do not run `ollama serve` if Ollama is already listening on port 11434.
 
