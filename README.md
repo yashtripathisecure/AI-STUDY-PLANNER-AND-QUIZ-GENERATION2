@@ -1,4 +1,4 @@
-# StudySphere — AI Study Planner.. 
+# StudySphere — AI Study Planner..  
 
 ## Requirements
 - Python 3.10+
